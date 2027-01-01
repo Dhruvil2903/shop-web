@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
-import './App.css'
+
 
 interface Product { id: number, name: string, price: number }
 
-function App() {
+function ProductListPage() {
 
   const [products, setProducts] = useState<Product[]>([]);
 
@@ -15,16 +15,16 @@ function App() {
   }, []);
 
   return (
-    <main className="p-10">
-      <h1 className="text-title font-bold text-blaze">My shoe shop</h1>
+    <section className="p-10">
+      <h1 className="text-title font-bold text-blaze">All shoes</h1>
       <ul>
         {products.map((product) => (
           <li key={product.id}>{product.name}: ${product.price}</li>
         ))}
       </ul>
 
-    </main>
+    </section>
   )
 }
 
-export default App
+export default ProductListPage
