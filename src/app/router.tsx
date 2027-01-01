@@ -1,7 +1,7 @@
 import { createBrowserRouter } from "react-router";
 import { SiteLayout } from "./SiteLayout";
 import { HomePage } from "../features/home/HomePage";
-import ProductListPage from "../features/products/ProductListPage";
+import { ProductListPage } from "../features/products/ProductListPage";
 
 export const router = createBrowserRouter([
     {
