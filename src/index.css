@@ -10,4 +10,6 @@
   --text-title: 2.75rem;
 }
 
-body { color: var(--color-ink); }
+body {
+  color: var(--color-ink);
+}
